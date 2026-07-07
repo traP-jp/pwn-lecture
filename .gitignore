@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Pwn / デバッグの生成物
+core
+core.*
+*.o
+*.gdb_history
+peda-session-*.txt
+.gdb_history
+
+# エディタ / OS
+.DS_Store
+*.swp
+.vscode/*
+!.vscode/extensions.json
+.clang-format
